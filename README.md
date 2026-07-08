@@ -30,7 +30,6 @@ To guarantee dashboard fluidity and prevent visual clutter for stakeholder repor
 Below is the deployment layout of the interactive retail analytics dashboard:
 
 ![Executive Retail Dashboard](stores_dashboard.JPG)
-*(Note: Replace 'your_dashboard_image_name.png' with the exact filename of the screenshot uploaded to this repository)*
 
 ---
 
