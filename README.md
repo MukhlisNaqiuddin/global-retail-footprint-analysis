@@ -29,7 +29,7 @@ To guarantee dashboard fluidity and prevent visual clutter for stakeholder repor
 ## 🖼️ Dashboard Architecture Preview
 Below is the deployment layout of the interactive retail analytics dashboard:
 
-![Executive Retail Dashboard](stores_dashboard.JPG)
+![Executive Retail Dashboard](stores_dashboard.jpg)
 
 ---
 
