@@ -1,7 +1,7 @@
 # Global Retail Footprint & Channel Optimization Analysis
 
 ## 🎯 Executive Summary
-This project delivers a comprehensive Exploratory Data Analysis (EDA) and interactive business intelligence dashboard analyzing the geographical distribution and channel performance of 100 global retail branches. By transforming raw categorical data into structured multi-dimensional insights, this analysis identifies key regional market leaders, uncovers hyper-localized channel strategies (e.g., transit-hub dominance in Germany), and highlights an accelerating digital shift in the Canadian market. These data-driven insights serve as a strategic framework for future corporate real estate allocations and global retail expansion.
+This project delivers a comprehensive Exploratory Data Analysis (EDA) and interactive business intelligence dashboard analyzing the geographical distribution and channel performance of 95 global retail branches. By transforming raw categorical data into structured multi-dimensional insights, this analysis identifies key regional market leaders, uncovers hyper-localized channel strategies (e.g., transit-hub dominance in Germany), and highlights an accelerating digital shift in the Canadian market. These data-driven insights serve as a strategic framework for future corporate real estate allocations and global retail expansion.
 
 ---
 
@@ -9,7 +9,7 @@ This project delivers a comprehensive Exploratory Data Analysis (EDA) and intera
 * **Core Platform:** Microsoft Excel (Enterprise Edition)
 * **Architecture & Modeling:** Analytical Data Modeling, Star-Schema Dimension Reduction, Cross-Tabulation
 * **Features Implemented:** Multi-Field Pivot Tables, Dynamic Slicers, Interconnected Pivot Charts, Advanced Data Cleansing
-* **Primary Dataset:** 100 international retail transaction points (`stores.xlsx`)
+* **Primary Dataset:** 95 international retail transaction points (`stores.xlsx`)
 
 ---
 
@@ -37,7 +37,7 @@ Below is the deployment layout of the interactive retail analytics dashboard:
 ## 💡 Strategic Key Insights & Data Findings
 
 ### 1. Core Geographic Market Dominance
-The descriptive analysis reveals that **Canada** and the **United Kingdom** anchor the organization's global footprint, commanding a combined **36% market share** (18 branches each). France follows closely at 16 cawangan, while Australia maintains a solid baseline at 15 cawangan. These four nations represent the primary revenue-generating clusters for physical infrastructure investments.
+The descriptive analysis reveals that **Canada** and the **United Kingdom** anchor the organization's global footprint, commanding a combined **36% market share** (18 branches each). France follows closely at 16 branches, while Australia maintains a solid baseline at 15 branches. These four nations represent the primary revenue-generating clusters for physical infrastructure investments.
 
 ### 2. Localized Transit-Hub Penetration (Germany)
 A deep-dive segment analysis into Central Europe reveals a highly targeted operational strategy in **Germany**. Unlike other regions, Germany's footprint is heavily concentrated in the **Airport Store** model (8 active locations). This underscores a highly successful, localized capture strategy targeting high-net-worth, high-traffic international transit passenger demographics.
